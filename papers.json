@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05 05:51:54",
+  "updated": "2026-12-06 05:38:32",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 668
+      "citations": 672
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
@@ -27,7 +27,7 @@
       "published": "2021-10-01",
       "link": "https://www.semanticscholar.org/paper/1921489a2801f053d0906079f0015ba6e68dd505",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 399
+      "citations": 402
     },
     {
       "title": "[Nature Communications] A biomimetic neural encoder for spiking neural network",
@@ -44,13 +44,6 @@
       "citations": 147
     },
     {
-      "title": "[Computer Vision and Pattern Recognition] Event-based Video Reconstruction via Potential-assisted Spiking Neural Network",
-      "published": "2022-01-25",
-      "link": "https://www.semanticscholar.org/paper/f40739ad93807944ce9b9816b25cdabb407308a0",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 146
-    },
-    {
       "title": "[Biomedical Signal Processing and Control] Energy efficient ECG classification with spiking neural network",
       "published": "2021-01-01",
       "link": "https://www.semanticscholar.org/paper/f11177822547ee2e23c62de2d50a81fc39ace6f3",
@@ -62,7 +55,7 @@
       "published": "2020-05-16",
       "link": "https://www.semanticscholar.org/paper/0c6dfd1688f2422224ecae0bbcd30df4e36042a6",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 120
+      "citations": 121
     },
     {
       "title": "[IEEE transactions on neural systems and rehabilitation engineering] A Spiking Neural Network With Adaptive Graph Convolution and LSTM for EEG-Based Brain-Computer Interfaces",
@@ -83,7 +76,7 @@
       "published": "2022",
       "link": "https://www.semanticscholar.org/paper/0484f95ef6a6ee544e0a9f9eb5dfe35f7166c09f",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 74
+      "citations": 76
     },
     {
       "title": "[IEEE Transactions on Neural Networks and Learning Systems] Spiking Neural Network for Ultralow-Latency and High-Accurate Object Detection",
@@ -128,6 +121,13 @@
       "citations": 54
     },
     {
+      "title": "[Electronics] Accurate ECG Classification Based on Spiking Neural Network and Attentional Mechanism for Real-Time Implementation on Personal Portable Devices",
+      "published": "2022-06-16",
+      "link": "https://www.semanticscholar.org/paper/e528725c9b70a6a59ca7364205abea72c7a55534",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 49
+    },
+    {
       "title": "[IEEE Transactions on Neural Networks and Learning Systems] A Bio-Inspired Spiking Attentional Neural Network for Attentional Selection in the Listening Brain",
       "published": "2023-08-16",
       "link": "https://www.semanticscholar.org/paper/ec87d6ef74f8d5c230be5cd3b103ba769dc696a4",
@@ -135,11 +135,11 @@
       "citations": 48
     },
     {
-      "title": "[Electronics] Accurate ECG Classification Based on Spiking Neural Network and Attentional Mechanism for Real-Time Implementation on Personal Portable Devices",
-      "published": "2022-06-16",
-      "link": "https://www.semanticscholar.org/paper/e528725c9b70a6a59ca7364205abea72c7a55534",
+      "title": "[Neural Networks] Sparser spiking activity can be better: Feature Refine-and-Mask spiking neural network for event-based visual recognition",
+      "published": "2023-07-01",
+      "link": "https://www.semanticscholar.org/paper/68e3c4072f774c33d71f763411ea89cee03f28f1",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 48
+      "citations": 45
     }
   ],
   "latest_papers": [
@@ -200,13 +200,6 @@
       "citations": 8
     },
     {
-      "title": "[Opto-Electronic Advances] Hardware-aware lightweight photonic spiking neural network for pattern classification",
-      "published": "2025-11-29",
-      "link": "https://www.semanticscholar.org/paper/1d6c06ba93e5b0c9255b9884799bc0eff921bd76",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 6
-    },
-    {
       "title": "[2025 4th International Conference on Artificial Intelligence, Human-Computer Interaction and Robotics (AIHCIR)] In-Sensor Synchronous Spatial-Temporal Encoding for Spiking Neural Networks on Human Action Recognition",
       "published": "2025-11-28",
       "link": "https://www.semanticscholar.org/paper/769b4867293ad59c4f5d50c273c39c0719e4c00a",
@@ -225,7 +218,7 @@
       "published": "2025-11-01",
       "link": "https://www.semanticscholar.org/paper/0f43a14895b974831a5ba621a148e12b5489ecea",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 20
+      "citations": 21
     },
     {
       "title": "[Nature Communications] A frugal Spiking Neural Network for unsupervised multivariate temporal pattern classification and multichannel spike sorting",
@@ -253,7 +246,7 @@
       "published": "2025-09-01",
       "link": "https://www.semanticscholar.org/paper/de88e6e0c3f8ea9a041f7582326276a4ca8c7086",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 21
+      "citations": 22
     },
     {
       "title": "[IEEE transactions on circuits and systems for video technology (Print)] Event-Based Video Reconstruction Via Spatial–Temporal Heterogeneous Spiking Neural Network",
@@ -282,6 +275,13 @@
       "link": "https://www.semanticscholar.org/paper/5ecd33890e96cac0f9369f79e0c11f0f1fe94d30",
       "ai_summary": "AI 总结生成失败。",
       "citations": 22
+    },
+    {
+      "title": "[International Conference on Systems] Generating Spiking Neural Network Code Libraries for Embedded Systems",
+      "published": "2025-07-29",
+      "link": "https://www.semanticscholar.org/paper/48d5153a552d747bc2e1542cfd6ce27d2605acde",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 8
     }
   ],
   "multi_agent_papers": [
