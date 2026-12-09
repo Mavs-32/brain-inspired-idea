@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08 09:40:33",
+  "updated": "2026-12-09 09:24:38",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 674
+      "citations": 676
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
@@ -221,6 +221,13 @@
       "citations": 21
     },
     {
+      "title": "[IEEE Transactions on Parallel and Distributed Systems] Mapping Large-Scale Spiking Neural Network on Arbitrary Meshed Neuromorphic Hardware",
+      "published": "2025-11-01",
+      "link": "https://www.semanticscholar.org/paper/680df4fc926fdfc4b83d93c1bbe182bc0fc8150a",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 6
+    },
+    {
       "title": "[Nature Communications] A frugal Spiking Neural Network for unsupervised multivariate temporal pattern classification and multichannel spike sorting",
       "published": "2025-10-17",
       "link": "https://www.semanticscholar.org/paper/dedb1867ef5e5c4d46e6012168cc5487cea9d042",
@@ -275,13 +282,6 @@
       "link": "https://www.semanticscholar.org/paper/5ecd33890e96cac0f9369f79e0c11f0f1fe94d30",
       "ai_summary": "AI 总结生成失败。",
       "citations": 22
-    },
-    {
-      "title": "[International Conference on Systems] Generating Spiking Neural Network Code Libraries for Embedded Systems",
-      "published": "2025-07-29",
-      "link": "https://www.semanticscholar.org/paper/48d5153a552d747bc2e1542cfd6ce27d2605acde",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 8
     }
   ],
   "multi_agent_papers": [
@@ -297,21 +297,21 @@
       "published": "2024-03-30",
       "link": "https://www.semanticscholar.org/paper/42258b105bdad2bc0a9358c5c4a89534a8395a24",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 133
+      "citations": 134
     },
     {
       "title": "[IEEE Access] DermCDSM: Clinical Decision Support Model for Dermatosis Using Systematic Approaches of Machine Learning and Deep Learning",
       "published": "2024",
       "link": "https://www.semanticscholar.org/paper/1d8c606517a17faefe353f751899333b3a50f690",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 43
+      "citations": 44
     },
     {
       "title": "[Journal of King Saud University: Computer and Information Sciences] A survey on autonomous navigation for mobile robots: From traditional techniques to deep learning and large language models",
       "published": "2025-08-21",
       "link": "https://www.semanticscholar.org/paper/f4bcf903dd2843a1367ce0e8420785a872b88017",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 41
+      "citations": 42
     },
     {
       "title": "[IEEE Transactions on Mobile Computing] Symmetry-Informed MARL: A Decentralized and Cooperative UAV Swarm Control Approach for Communication Coverage",
@@ -360,7 +360,7 @@
       "published": "2024-04-24",
       "link": "https://www.semanticscholar.org/paper/747d5ea59ccbfac5df05fc0a4e9f74c342f22260",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 8
+      "citations": 9
     },
     {
       "title": "[International Journal on Information Technologies and Security] Modeling of neural network monitoring agent to predict traffic spikes and agent training",
