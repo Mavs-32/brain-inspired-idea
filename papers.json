@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 09:24:38",
+  "updated": "2026-12-10 12:47:45",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
@@ -13,7 +13,7 @@
       "published": "2019-03-12",
       "link": "https://www.semanticscholar.org/paper/71b411d47ae7b9cf8f6ff26dc2eda8e5038ef94c",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 595
+      "citations": 596
     },
     {
       "title": "[Computer Vision and Pattern Recognition] RMP-SNN: Residual Membrane Potential Neuron for Enabling Deeper High-Accuracy and Low-Latency Spiking Neural Network",
@@ -62,7 +62,7 @@
       "published": "2023-02-22",
       "link": "https://www.semanticscholar.org/paper/147e306d10e8ee19caf3b84ffbda3a984cd5db8d",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 95
+      "citations": 96
     },
     {
       "title": "[Neural Networks] An unsupervised STDP-based spiking neural network inspired by biologically plausible learning rules and connections",
@@ -111,7 +111,7 @@
       "published": "2021-04-16",
       "link": "https://www.semanticscholar.org/paper/53306dd7203c08605f6c5c322a46b14dc5b2c4bb",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 58
+      "citations": 59
     },
     {
       "title": "[IEEE International Joint Conference on Neural Network] CARLsim 6: An Open Source Library for Large-Scale, Biologically Detailed Spiking Neural Network Simulation",
@@ -218,7 +218,7 @@
       "published": "2025-11-01",
       "link": "https://www.semanticscholar.org/paper/0f43a14895b974831a5ba621a148e12b5489ecea",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 21
+      "citations": 22
     },
     {
       "title": "[IEEE Transactions on Parallel and Distributed Systems] Mapping Large-Scale Spiking Neural Network on Arbitrary Meshed Neuromorphic Hardware",
