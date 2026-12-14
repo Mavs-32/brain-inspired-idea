@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 11:30:00",
+  "updated": "2026-12-14 12:15:12",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
@@ -398,6 +398,13 @@
       "citations": 3
     },
     {
+      "title": "[Axioms] A Hybrid Particle Swarm Optimization Approach for Flexible Job Shop Scheduling Problem with Transportation and Setup Times",
+      "published": "2026-02-07",
+      "link": "https://www.semanticscholar.org/paper/a7a22733893468fd9c853bd99bd997f0ec2ad959",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 2
+    },
+    {
       "title": "[PeerJ Computer Science] A hybrid ABC-based online evolving spiking neural network for unsupervised anomaly detection in streaming data",
       "published": "2025-10-14",
       "link": "https://www.semanticscholar.org/paper/1bb45a34ab910da372f46a3cb7917f2c078f353c",
@@ -457,13 +464,6 @@
       "title": "[Scientific Reports] A hierarchical neuromorphic multi agent framework for energy aware and secure 6G resource optimization using Neuro6G agent",
       "published": "2026-05-24",
       "link": "https://www.semanticscholar.org/paper/1ec612c335ce72cf6876c7400a61f27d7d47bba8",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 1
-    },
-    {
-      "title": "[Axioms] A Hybrid Particle Swarm Optimization Approach for Flexible Job Shop Scheduling Problem with Transportation and Setup Times",
-      "published": "2026-02-07",
-      "link": "https://www.semanticscholar.org/paper/a7a22733893468fd9c853bd99bd997f0ec2ad959",
       "ai_summary": "AI 总结生成失败。",
       "citations": 1
     },
