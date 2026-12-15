@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 12:15:12",
+  "updated": "2026-12-15 18:07:54",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
@@ -42,6 +42,13 @@
       "link": "https://www.semanticscholar.org/paper/8fa44efea525b8bd930440221c334ff7646efa98",
       "ai_summary": "AI 总结生成失败。",
       "citations": 152
+    },
+    {
+      "title": "[Computer Vision and Pattern Recognition] Event-based Video Reconstruction via Potential-assisted Spiking Neural Network",
+      "published": "2022-01-25",
+      "link": "https://www.semanticscholar.org/paper/f40739ad93807944ce9b9816b25cdabb407308a0",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 146
     },
     {
       "title": "[Biomedical Signal Processing and Control] Energy efficient ECG classification with spiking neural network",
@@ -133,13 +140,6 @@
       "link": "https://www.semanticscholar.org/paper/68e3c4072f774c33d71f763411ea89cee03f28f1",
       "ai_summary": "AI 总结生成失败。",
       "citations": 45
-    },
-    {
-      "title": "[Neural Networks] Directly Training Temporal Spiking Neural Network with Sparse Surrogate Gradient",
-      "published": "2024-06-28",
-      "link": "https://www.semanticscholar.org/paper/43c708fe287819482597facdffd5da5472846c0b",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 38
     }
   ],
   "latest_papers": [
@@ -311,7 +311,7 @@
       "published": "2025-08-21",
       "link": "https://www.semanticscholar.org/paper/f4bcf903dd2843a1367ce0e8420785a872b88017",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 42
+      "citations": 43
     },
     {
       "title": "[IEEE Transactions on Mobile Computing] Symmetry-Informed MARL: A Decentralized and Cooperative UAV Swarm Control Approach for Communication Coverage",
