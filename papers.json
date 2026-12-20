@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19 03:44:27",
+  "updated": "2026-12-20 03:30:41",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 687
+      "citations": 691
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
@@ -20,7 +20,7 @@
       "published": "2020-02-25",
       "link": "https://www.semanticscholar.org/paper/8aad18f5c474cd25e283a7b3c956894d94f82873",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 450
+      "citations": 452
     },
     {
       "title": "[IEEE Transactions on Neural Networks and Learning Systems] DIET-SNN: A Low-Latency Spiking Neural Network With Direct Input Encoding and Leakage and Threshold Optimization",
@@ -41,7 +41,7 @@
       "published": "2023-05-31",
       "link": "https://www.semanticscholar.org/paper/8fa44efea525b8bd930440221c334ff7646efa98",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 152
+      "citations": 153
     },
     {
       "title": "[Computer Vision and Pattern Recognition] Event-based Video Reconstruction via Potential-assisted Spiking Neural Network",
@@ -121,16 +121,16 @@
       "citations": 55
     },
     {
-      "title": "[IEEE Transactions on Neural Networks and Learning Systems] A Bio-Inspired Spiking Attentional Neural Network for Attentional Selection in the Listening Brain",
-      "published": "2023-08-16",
-      "link": "https://www.semanticscholar.org/paper/ec87d6ef74f8d5c230be5cd3b103ba769dc696a4",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 49
-    },
-    {
       "title": "[Electronics] Accurate ECG Classification Based on Spiking Neural Network and Attentional Mechanism for Real-Time Implementation on Personal Portable Devices",
       "published": "2022-06-16",
       "link": "https://www.semanticscholar.org/paper/e528725c9b70a6a59ca7364205abea72c7a55534",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 50
+    },
+    {
+      "title": "[IEEE Transactions on Neural Networks and Learning Systems] A Bio-Inspired Spiking Attentional Neural Network for Attentional Selection in the Listening Brain",
+      "published": "2023-08-16",
+      "link": "https://www.semanticscholar.org/paper/ec87d6ef74f8d5c230be5cd3b103ba769dc696a4",
       "ai_summary": "AI 总结生成失败。",
       "citations": 49
     },
@@ -253,7 +253,7 @@
       "published": "2025-09-01",
       "link": "https://www.semanticscholar.org/paper/de88e6e0c3f8ea9a041f7582326276a4ca8c7086",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 22
+      "citations": 23
     },
     {
       "title": "[IEEE transactions on circuits and systems for video technology (Print)] Event-Based Video Reconstruction Via Spatial–Temporal Heterogeneous Spiking Neural Network",
@@ -304,14 +304,14 @@
       "published": "2025-08-21",
       "link": "https://www.semanticscholar.org/paper/f4bcf903dd2843a1367ce0e8420785a872b88017",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 45
+      "citations": 46
     },
     {
       "title": "[IEEE Access] DermCDSM: Clinical Decision Support Model for Dermatosis Using Systematic Approaches of Machine Learning and Deep Learning",
       "published": "2024",
       "link": "https://www.semanticscholar.org/paper/1d8c606517a17faefe353f751899333b3a50f690",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 45
+      "citations": 46
     },
     {
       "title": "[IEEE Transactions on Mobile Computing] Symmetry-Informed MARL: A Decentralized and Cooperative UAV Swarm Control Approach for Communication Coverage",
@@ -325,7 +325,7 @@
       "published": "2026-03-09",
       "link": "https://www.semanticscholar.org/paper/0cc1b05b3c677c0c72217963aebd070e13d25a01",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 20
+      "citations": 21
     },
     {
       "title": "[Iran Journal of Computer Science] Quantum computing and neuromorphic computing for safe, reliable, and explainable multi-agent reinforcement learning: optimal control in autonomous robotics",
@@ -405,6 +405,13 @@
       "citations": 3
     },
     {
+      "title": "[IEEE/RJS International Conference on Intelligent RObots and Systems] Formal Verification of Learned Multi-Agent Communication Policies via Decision Tree Distillation",
+      "published": "2026-06-17",
+      "link": "https://www.semanticscholar.org/paper/0fa878b44df0341bb28dcf800025bf953c771cf1",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 2
+    },
+    {
       "title": "[PeerJ Computer Science] A hybrid ABC-based online evolving spiking neural network for unsupervised anomaly detection in streaming data",
       "published": "2025-10-14",
       "link": "https://www.semanticscholar.org/paper/1bb45a34ab910da372f46a3cb7917f2c078f353c",
@@ -445,13 +452,6 @@
       "link": "https://www.semanticscholar.org/paper/c3d8a7dfa8c8397672b402bbda374f07caf303b3",
       "ai_summary": "AI 总结生成失败。",
       "citations": 2
-    },
-    {
-      "title": "[IEEE/RJS International Conference on Intelligent RObots and Systems] Formal Verification of Learned Multi-Agent Communication Policies via Decision Tree Distillation",
-      "published": "2026-06-17",
-      "link": "https://www.semanticscholar.org/paper/0fa878b44df0341bb28dcf800025bf953c771cf1",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 1
     },
     {
       "title": "[Drones] A2C-LLM: An Actor-Critic-Enhanced Large Language Model for UAV Swarm Multi-Target Task Allocation",
