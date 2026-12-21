@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-20 03:30:41",
+  "updated": "2026-12-21 03:50:06",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 691
+      "citations": 698
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
       "published": "2019-03-12",
       "link": "https://www.semanticscholar.org/paper/71b411d47ae7b9cf8f6ff26dc2eda8e5038ef94c",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 604
+      "citations": 605
     },
     {
       "title": "[Computer Vision and Pattern Recognition] RMP-SNN: Residual Membrane Potential Neuron for Enabling Deeper High-Accuracy and Low-Latency Spiking Neural Network",
       "published": "2020-02-25",
       "link": "https://www.semanticscholar.org/paper/8aad18f5c474cd25e283a7b3c956894d94f82873",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 452
+      "citations": 454
     },
     {
       "title": "[IEEE Transactions on Neural Networks and Learning Systems] DIET-SNN: A Low-Latency Spiking Neural Network With Direct Input Encoding and Leakage and Threshold Optimization",
@@ -34,7 +34,7 @@
       "published": "2021-04-09",
       "link": "https://www.semanticscholar.org/paper/28bf3b2499c1a77dc5e1a05bef3b26cb56d25483",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 174
+      "citations": 175
     },
     {
       "title": "[IEEE Transactions on Pattern Analysis and Machine Intelligence] Fast-SNN: Fast Spiking Neural Network by Converting Quantized ANN",
@@ -48,7 +48,7 @@
       "published": "2022-01-25",
       "link": "https://www.semanticscholar.org/paper/f40739ad93807944ce9b9816b25cdabb407308a0",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 146
+      "citations": 148
     },
     {
       "title": "[Biomedical Signal Processing and Control] Energy efficient ECG classification with spiking neural network",
@@ -90,28 +90,7 @@
       "published": "2021-07-01",
       "link": "https://www.semanticscholar.org/paper/c1cc9d133afee2320c311b3e1ce8d9dd6aa3e3be",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 68
-    },
-    {
-      "title": "[Neural Networks] BackEISNN: A Deep Spiking Neural Network with Adaptive Self-Feedback and Balanced Excitatory-Inhibitory Neurons",
-      "published": "2021-05-27",
-      "link": "https://www.semanticscholar.org/paper/4d19b91d9356576a2bdf99a6d14174339d2375bf",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 60
-    },
-    {
-      "title": "[arXiv.org] A Spiking Neural Network for Image Segmentation",
-      "published": "2021-06-16",
-      "link": "https://www.semanticscholar.org/paper/bcc16bfdccde09cb28ec569aa58f52be20fb05bd",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 60
-    },
-    {
-      "title": "[Neural computing & applications (Print)] Detection of COVID-19 from CT scan images: A spiking neural network-based approach",
-      "published": "2021-04-16",
-      "link": "https://www.semanticscholar.org/paper/53306dd7203c08605f6c5c322a46b14dc5b2c4bb",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 59
+      "citations": 69
     },
     {
       "title": "[IEEE International Joint Conference on Neural Network] CARLsim 6: An Open Source Library for Large-Scale, Biologically Detailed Spiking Neural Network Simulation",
@@ -139,10 +118,38 @@
       "published": "2023-07-01",
       "link": "https://www.semanticscholar.org/paper/68e3c4072f774c33d71f763411ea89cee03f28f1",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 45
+      "citations": 46
+    },
+    {
+      "title": "[Neural Networks] Directly Training Temporal Spiking Neural Network with Sparse Surrogate Gradient",
+      "published": "2024-06-28",
+      "link": "https://www.semanticscholar.org/paper/43c708fe287819482597facdffd5da5472846c0b",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 38
+    },
+    {
+      "title": "[Neural Networks] A neuroscience-inspired spiking neural network for EEG-based auditory spatial attention detection",
+      "published": "2022-05-01",
+      "link": "https://www.semanticscholar.org/paper/750e5d98f540c7beb024828954a739dacf24e6bd",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 38
+    },
+    {
+      "title": "[Neural Networks] Efficient spiking neural network design via neural architecture search",
+      "published": "2024-02-01",
+      "link": "https://www.semanticscholar.org/paper/26eb83bee8c3c65c7a3819f613139d4b9fa56ba5",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 37
     }
   ],
   "latest_papers": [
+    {
+      "title": "[Global Conference on Consumer Electronics] A Proposal for an MLIR-Based Compiler Frontend Architecture Targeting CSNN Models",
+      "published": "2026-10-01",
+      "link": "https://www.semanticscholar.org/paper/e99d5ed0bf4d84666a535d09f7fd0dd243d8b192",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 0
+    },
     {
       "title": "[Advanced Functional Materials] Device–System Co‐Design of a Memristor‐Based 3D Convolutional Spiking Neural Network for Dynamic Vision Processing",
       "published": "2026-09-28",
@@ -218,7 +225,7 @@
       "published": "2025-11-01",
       "link": "https://www.semanticscholar.org/paper/0f43a14895b974831a5ba621a148e12b5489ecea",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 24
+      "citations": 25
     },
     {
       "title": "[IEEE Transactions on Parallel and Distributed Systems] Mapping Large-Scale Spiking Neural Network on Arbitrary Meshed Neuromorphic Hardware",
@@ -275,13 +282,6 @@
       "link": "https://www.semanticscholar.org/paper/757218c61be570fa329e44061f3e527b5ea7d8aa",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
-    },
-    {
-      "title": "[Nano letters (Print)] Ferroelectric/Antiferroelectric HfZrOx Artificial Synapses/Neurons for Convolutional Neural Network-Spiking Neural Network Neuromorphic Computing.",
-      "published": "2025-08-19",
-      "link": "https://www.semanticscholar.org/paper/5ecd33890e96cac0f9369f79e0c11f0f1fe94d30",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 22
     }
   ],
   "multi_agent_papers": [
@@ -304,14 +304,14 @@
       "published": "2025-08-21",
       "link": "https://www.semanticscholar.org/paper/f4bcf903dd2843a1367ce0e8420785a872b88017",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 46
+      "citations": 48
     },
     {
       "title": "[IEEE Access] DermCDSM: Clinical Decision Support Model for Dermatosis Using Systematic Approaches of Machine Learning and Deep Learning",
       "published": "2024",
       "link": "https://www.semanticscholar.org/paper/1d8c606517a17faefe353f751899333b3a50f690",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 46
+      "citations": 47
     },
     {
       "title": "[IEEE Transactions on Mobile Computing] Symmetry-Informed MARL: A Decentralized and Cooperative UAV Swarm Control Approach for Communication Coverage",
@@ -328,18 +328,18 @@
       "citations": 21
     },
     {
+      "title": "[IEEE transactions on computers] JCSRC: Joint Client Selection and Resource Configuration for Energy-Efficient Multi-Task Federated Learning",
+      "published": "2025-12-01",
+      "link": "https://www.semanticscholar.org/paper/80c8581006a6fa1c5574886b7a9f041335ccc862",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 18
+    },
+    {
       "title": "[Iran Journal of Computer Science] Quantum computing and neuromorphic computing for safe, reliable, and explainable multi-agent reinforcement learning: optimal control in autonomous robotics",
       "published": "2024-07-29",
       "link": "https://www.semanticscholar.org/paper/73fc348edc6f9b467b6a0c385bdd973321a3c9a9",
       "ai_summary": "AI 总结生成失败。",
       "citations": 18
-    },
-    {
-      "title": "[IEEE transactions on computers] JCSRC: Joint Client Selection and Resource Configuration for Energy-Efficient Multi-Task Federated Learning",
-      "published": "2025-12-01",
-      "link": "https://www.semanticscholar.org/paper/80c8581006a6fa1c5574886b7a9f041335ccc862",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 17
     },
     {
       "title": "[Drones] Variations in Multi-Agent Actor–Critic Frameworks for Joint Optimizations in UAV Swarm Networks: Recent Evolution, Challenges, and Directions",
@@ -496,6 +496,13 @@
       "citations": 1
     },
     {
+      "title": "[2025 4th International Conference on Range Technology (ICORT)] Adaptive Resilience and Self-Healing in Aerospace System-of-Systems (SoS) Using Graph Neural Networks and Adversarial Machine Learning",
+      "published": "2025-03-06",
+      "link": "https://www.semanticscholar.org/paper/50c248c9c7d90c768aeaa98d166b8c3a7193cafc",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 1
+    },
+    {
       "title": "[ICC 2025 - IEEE International Conference on Communications] LE-MHAPPO-Enhanced DNN Task Partitioning in Energy-Harvesting Heterogeneous UAV Swarms",
       "published": "2025-06-08",
       "link": "https://www.semanticscholar.org/paper/f17aa37eb39da8362b2182376f876e7f46e1a97a",
@@ -555,13 +562,6 @@
       "title": "[2026 6th International Conference on Electronics, Circuits and Information Engineering (ECIE)] FPGA-Accelerated Space-Temporal Graph Neural Networks for Adaptive Communication Optimization in Multi-Robot and UAV Swarms",
       "published": "2026-05-08",
       "link": "https://www.semanticscholar.org/paper/f3e60766c2a7ca57828221066a4fcd7996b693ad",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 0
-    },
-    {
-      "title": "[2026 International Conference on Emerging Trends in Information, Communication & Systems (ICETICS)] AI-Driven Swarm Robotics for Autonomous Exploration",
-      "published": "2026-07-01",
-      "link": "https://www.semanticscholar.org/paper/42aaf4645b6c53d4532bb6a1a9fdf9c71fc6a6c3",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     }
