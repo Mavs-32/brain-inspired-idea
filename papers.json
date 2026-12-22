@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 03:50:06",
+  "updated": "2026-12-22 05:24:36",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
@@ -27,14 +27,14 @@
       "published": "2021-10-01",
       "link": "https://www.semanticscholar.org/paper/1921489a2801f053d0906079f0015ba6e68dd505",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 409
+      "citations": 410
     },
     {
       "title": "[Nature Communications] A biomimetic neural encoder for spiking neural network",
       "published": "2021-04-09",
       "link": "https://www.semanticscholar.org/paper/28bf3b2499c1a77dc5e1a05bef3b26cb56d25483",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 175
+      "citations": 176
     },
     {
       "title": "[IEEE Transactions on Pattern Analysis and Machine Intelligence] Fast-SNN: Fast Spiking Neural Network by Converting Quantized ANN",
@@ -42,13 +42,6 @@
       "link": "https://www.semanticscholar.org/paper/8fa44efea525b8bd930440221c334ff7646efa98",
       "ai_summary": "AI 总结生成失败。",
       "citations": 153
-    },
-    {
-      "title": "[Computer Vision and Pattern Recognition] Event-based Video Reconstruction via Potential-assisted Spiking Neural Network",
-      "published": "2022-01-25",
-      "link": "https://www.semanticscholar.org/paper/f40739ad93807944ce9b9816b25cdabb407308a0",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 148
     },
     {
       "title": "[Biomedical Signal Processing and Control] Energy efficient ECG classification with spiking neural network",
@@ -93,6 +86,27 @@
       "citations": 69
     },
     {
+      "title": "[Neural Networks] BackEISNN: A Deep Spiking Neural Network with Adaptive Self-Feedback and Balanced Excitatory-Inhibitory Neurons",
+      "published": "2021-05-27",
+      "link": "https://www.semanticscholar.org/paper/4d19b91d9356576a2bdf99a6d14174339d2375bf",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 60
+    },
+    {
+      "title": "[arXiv.org] A Spiking Neural Network for Image Segmentation",
+      "published": "2021-06-16",
+      "link": "https://www.semanticscholar.org/paper/bcc16bfdccde09cb28ec569aa58f52be20fb05bd",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 60
+    },
+    {
+      "title": "[Neural computing & applications (Print)] Detection of COVID-19 from CT scan images: A spiking neural network-based approach",
+      "published": "2021-04-16",
+      "link": "https://www.semanticscholar.org/paper/53306dd7203c08605f6c5c322a46b14dc5b2c4bb",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 59
+    },
+    {
       "title": "[IEEE International Joint Conference on Neural Network] CARLsim 6: An Open Source Library for Large-Scale, Biologically Detailed Spiking Neural Network Simulation",
       "published": "2022-07-18",
       "link": "https://www.semanticscholar.org/paper/cc471d722538cbeb409a5ea9ed254e6d8f8cd370",
@@ -126,20 +140,6 @@
       "link": "https://www.semanticscholar.org/paper/43c708fe287819482597facdffd5da5472846c0b",
       "ai_summary": "AI 总结生成失败。",
       "citations": 38
-    },
-    {
-      "title": "[Neural Networks] A neuroscience-inspired spiking neural network for EEG-based auditory spatial attention detection",
-      "published": "2022-05-01",
-      "link": "https://www.semanticscholar.org/paper/750e5d98f540c7beb024828954a739dacf24e6bd",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 38
-    },
-    {
-      "title": "[Neural Networks] Efficient spiking neural network design via neural architecture search",
-      "published": "2024-02-01",
-      "link": "https://www.semanticscholar.org/paper/26eb83bee8c3c65c7a3819f613139d4b9fa56ba5",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 37
     }
   ],
   "latest_papers": [
@@ -253,7 +253,7 @@
       "published": "2025-09-05",
       "link": "https://www.semanticscholar.org/paper/7e11a9669a8edb8976d9c7d20bc6a7cbb32e6be6",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 7
+      "citations": 8
     },
     {
       "title": "[IEEE Transactions on Circuits and Systems for Artificial Intelligence] FPGA-Based Adaptive LIF Neuron for High-Speed, Energy-Efficient Spiking Neural Network",
@@ -360,7 +360,7 @@
       "published": "2024-04-24",
       "link": "https://www.semanticscholar.org/paper/747d5ea59ccbfac5df05fc0a4e9f74c342f22260",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 9
+      "citations": 10
     },
     {
       "title": "[International Journal on Information Technologies and Security] Modeling of neural network monitoring agent to predict traffic spikes and agent training",
