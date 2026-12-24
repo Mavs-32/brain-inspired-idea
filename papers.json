@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23 04:39:53",
+  "updated": "2026-12-24 04:45:16",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 700
+      "citations": 701
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
@@ -27,7 +27,7 @@
       "published": "2021-10-01",
       "link": "https://www.semanticscholar.org/paper/1921489a2801f053d0906079f0015ba6e68dd505",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 410
+      "citations": 411
     },
     {
       "title": "[Nature Communications] A biomimetic neural encoder for spiking neural network",
@@ -83,19 +83,12 @@
       "published": "2021-07-01",
       "link": "https://www.semanticscholar.org/paper/c1cc9d133afee2320c311b3e1ce8d9dd6aa3e3be",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 69
+      "citations": 70
     },
     {
       "title": "[Neural Networks] BackEISNN: A Deep Spiking Neural Network with Adaptive Self-Feedback and Balanced Excitatory-Inhibitory Neurons",
       "published": "2021-05-27",
       "link": "https://www.semanticscholar.org/paper/4d19b91d9356576a2bdf99a6d14174339d2375bf",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 60
-    },
-    {
-      "title": "[arXiv.org] A Spiking Neural Network for Image Segmentation",
-      "published": "2021-06-16",
-      "link": "https://www.semanticscholar.org/paper/bcc16bfdccde09cb28ec569aa58f52be20fb05bd",
       "ai_summary": "AI 总结生成失败。",
       "citations": 60
     },
@@ -114,16 +107,16 @@
       "citations": 55
     },
     {
-      "title": "[IEEE Transactions on Neural Networks and Learning Systems] A Bio-Inspired Spiking Attentional Neural Network for Attentional Selection in the Listening Brain",
-      "published": "2023-08-16",
-      "link": "https://www.semanticscholar.org/paper/ec87d6ef74f8d5c230be5cd3b103ba769dc696a4",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 50
-    },
-    {
       "title": "[Electronics] Accurate ECG Classification Based on Spiking Neural Network and Attentional Mechanism for Real-Time Implementation on Personal Portable Devices",
       "published": "2022-06-16",
       "link": "https://www.semanticscholar.org/paper/e528725c9b70a6a59ca7364205abea72c7a55534",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 51
+    },
+    {
+      "title": "[IEEE Transactions on Neural Networks and Learning Systems] A Bio-Inspired Spiking Attentional Neural Network for Attentional Selection in the Listening Brain",
+      "published": "2023-08-16",
+      "link": "https://www.semanticscholar.org/paper/ec87d6ef74f8d5c230be5cd3b103ba769dc696a4",
       "ai_summary": "AI 总结生成失败。",
       "citations": 50
     },
@@ -138,6 +131,13 @@
       "title": "[Neural Networks] Directly Training Temporal Spiking Neural Network with Sparse Surrogate Gradient",
       "published": "2024-06-28",
       "link": "https://www.semanticscholar.org/paper/43c708fe287819482597facdffd5da5472846c0b",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 39
+    },
+    {
+      "title": "[Neural Networks] A neuroscience-inspired spiking neural network for EEG-based auditory spatial attention detection",
+      "published": "2022-05-01",
+      "link": "https://www.semanticscholar.org/paper/750e5d98f540c7beb024828954a739dacf24e6bd",
       "ai_summary": "AI 总结生成失败。",
       "citations": 38
     }
