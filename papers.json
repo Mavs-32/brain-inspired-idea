@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 04:29:36",
+  "updated": "2026-12-26 04:27:33",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
@@ -27,7 +27,7 @@
       "published": "2021-10-01",
       "link": "https://www.semanticscholar.org/paper/1921489a2801f053d0906079f0015ba6e68dd505",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 411
+      "citations": 412
     },
     {
       "title": "[Nature Communications] A biomimetic neural encoder for spiking neural network",
@@ -41,7 +41,7 @@
       "published": "2023-05-31",
       "link": "https://www.semanticscholar.org/paper/8fa44efea525b8bd930440221c334ff7646efa98",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 155
+      "citations": 156
     },
     {
       "title": "[Computer Vision and Pattern Recognition] Event-based Video Reconstruction via Potential-assisted Spiking Neural Network",
@@ -100,6 +100,13 @@
       "citations": 60
     },
     {
+      "title": "[Neural computing & applications (Print)] Detection of COVID-19 from CT scan images: A spiking neural network-based approach",
+      "published": "2021-04-16",
+      "link": "https://www.semanticscholar.org/paper/53306dd7203c08605f6c5c322a46b14dc5b2c4bb",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 59
+    },
+    {
       "title": "[IEEE International Joint Conference on Neural Network] CARLsim 6: An Open Source Library for Large-Scale, Biologically Detailed Spiking Neural Network Simulation",
       "published": "2022-07-18",
       "link": "https://www.semanticscholar.org/paper/cc471d722538cbeb409a5ea9ed254e6d8f8cd370",
@@ -133,13 +140,6 @@
       "link": "https://www.semanticscholar.org/paper/43c708fe287819482597facdffd5da5472846c0b",
       "ai_summary": "AI 总结生成失败。",
       "citations": 39
-    },
-    {
-      "title": "[Neural Networks] Efficient spiking neural network design via neural architecture search",
-      "published": "2024-02-01",
-      "link": "https://www.semanticscholar.org/paper/26eb83bee8c3c65c7a3819f613139d4b9fa56ba5",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 38
     }
   ],
   "latest_papers": [
