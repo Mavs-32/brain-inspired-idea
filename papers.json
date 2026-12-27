@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26 04:27:33",
+  "updated": "2026-12-27 04:06:29",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 705
+      "citations": 707
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
@@ -27,14 +27,14 @@
       "published": "2021-10-01",
       "link": "https://www.semanticscholar.org/paper/1921489a2801f053d0906079f0015ba6e68dd505",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 412
+      "citations": 413
     },
     {
       "title": "[Nature Communications] A biomimetic neural encoder for spiking neural network",
       "published": "2021-04-09",
       "link": "https://www.semanticscholar.org/paper/28bf3b2499c1a77dc5e1a05bef3b26cb56d25483",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 177
+      "citations": 178
     },
     {
       "title": "[IEEE Transactions on Pattern Analysis and Machine Intelligence] Fast-SNN: Fast Spiking Neural Network by Converting Quantized ANN",
@@ -69,7 +69,7 @@
       "published": "2022-07-06",
       "link": "https://www.semanticscholar.org/paper/ffa70f147756c642669ab5b5298c48296c2ba1ca",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 80
+      "citations": 81
     },
     {
       "title": "[Neural Information Processing Systems] SNN-RAT: Robustness-enhanced Spiking Neural Network through Regularized Adversarial Training",
@@ -98,13 +98,6 @@
       "link": "https://www.semanticscholar.org/paper/4d19b91d9356576a2bdf99a6d14174339d2375bf",
       "ai_summary": "AI 总结生成失败。",
       "citations": 60
-    },
-    {
-      "title": "[Neural computing & applications (Print)] Detection of COVID-19 from CT scan images: A spiking neural network-based approach",
-      "published": "2021-04-16",
-      "link": "https://www.semanticscholar.org/paper/53306dd7203c08605f6c5c322a46b14dc5b2c4bb",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 59
     },
     {
       "title": "[IEEE International Joint Conference on Neural Network] CARLsim 6: An Open Source Library for Large-Scale, Biologically Detailed Spiking Neural Network Simulation",
@@ -140,6 +133,13 @@
       "link": "https://www.semanticscholar.org/paper/43c708fe287819482597facdffd5da5472846c0b",
       "ai_summary": "AI 总结生成失败。",
       "citations": 39
+    },
+    {
+      "title": "[Neural Networks] Efficient spiking neural network design via neural architecture search",
+      "published": "2024-02-01",
+      "link": "https://www.semanticscholar.org/paper/26eb83bee8c3c65c7a3819f613139d4b9fa56ba5",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 38
     }
   ],
   "latest_papers": [
@@ -267,7 +267,7 @@
       "published": "2025-09-01",
       "link": "https://www.semanticscholar.org/paper/6ce0fab2e3142069f13fcb27535570f08411d20a",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 18
+      "citations": 19
     },
     {
       "title": "[IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems] Advancing Neuromorphic Architecture Toward Emerging Spiking Neural Network on FPGA",
@@ -496,6 +496,13 @@
       "citations": 1
     },
     {
+      "title": "[2025 IEEE International Conference on Intelligent Signal Processing and Effective Communication Technologies (INSPECT)] Design of an Iterative AI Driven Multi-Model Framework for Optimization and Adaptive Control in Large-Scale CPS IoT and Intelligent Transportation Systems",
+      "published": "2025-11-07",
+      "link": "https://www.semanticscholar.org/paper/3c342f576bf745b7dda4d5542d382ea545e3c280",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 1
+    },
+    {
       "title": "[2025 4th International Conference on Range Technology (ICORT)] Adaptive Resilience and Self-Healing in Aerospace System-of-Systems (SoS) Using Graph Neural Networks and Adversarial Machine Learning",
       "published": "2025-03-06",
       "link": "https://www.semanticscholar.org/paper/50c248c9c7d90c768aeaa98d166b8c3a7193cafc",
@@ -555,13 +562,6 @@
       "title": "[Buildings] Graph Neural Network-Driven Adaptive MARL with Meta-Learning for Resilient Dynamic Optimization of Sports Building Facilities",
       "published": "2026-09-17",
       "link": "https://www.semanticscholar.org/paper/66d71d0c8abe8576bc643866cf5b92780fafeedd",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 0
-    },
-    {
-      "title": "[2026 6th International Conference on Electronics, Circuits and Information Engineering (ECIE)] FPGA-Accelerated Space-Temporal Graph Neural Networks for Adaptive Communication Optimization in Multi-Robot and UAV Swarms",
-      "published": "2026-05-08",
-      "link": "https://www.semanticscholar.org/paper/f3e60766c2a7ca57828221066a4fcd7996b693ad",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     }
