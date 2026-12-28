@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27 04:06:29",
+  "updated": "2026-12-28 04:35:56",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 707
+      "citations": 708
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
@@ -93,13 +93,6 @@
       "citations": 70
     },
     {
-      "title": "[Neural Networks] BackEISNN: A Deep Spiking Neural Network with Adaptive Self-Feedback and Balanced Excitatory-Inhibitory Neurons",
-      "published": "2021-05-27",
-      "link": "https://www.semanticscholar.org/paper/4d19b91d9356576a2bdf99a6d14174339d2375bf",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 60
-    },
-    {
       "title": "[IEEE International Joint Conference on Neural Network] CARLsim 6: An Open Source Library for Large-Scale, Biologically Detailed Spiking Neural Network Simulation",
       "published": "2022-07-18",
       "link": "https://www.semanticscholar.org/paper/cc471d722538cbeb409a5ea9ed254e6d8f8cd370",
@@ -138,6 +131,13 @@
       "title": "[Neural Networks] Efficient spiking neural network design via neural architecture search",
       "published": "2024-02-01",
       "link": "https://www.semanticscholar.org/paper/26eb83bee8c3c65c7a3819f613139d4b9fa56ba5",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 38
+    },
+    {
+      "title": "[Neural Networks] A neuroscience-inspired spiking neural network for EEG-based auditory spatial attention detection",
+      "published": "2022-05-01",
+      "link": "https://www.semanticscholar.org/paper/750e5d98f540c7beb024828954a739dacf24e6bd",
       "ai_summary": "AI 总结生成失败。",
       "citations": 38
     }
