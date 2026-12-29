@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28 04:35:56",
+  "updated": "2026-12-29 05:48:02",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 708
+      "citations": 709
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
@@ -20,14 +20,14 @@
       "published": "2020-02-25",
       "link": "https://www.semanticscholar.org/paper/8aad18f5c474cd25e283a7b3c956894d94f82873",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 455
+      "citations": 457
     },
     {
       "title": "[IEEE Transactions on Neural Networks and Learning Systems] DIET-SNN: A Low-Latency Spiking Neural Network With Direct Input Encoding and Leakage and Threshold Optimization",
       "published": "2021-10-01",
       "link": "https://www.semanticscholar.org/paper/1921489a2801f053d0906079f0015ba6e68dd505",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 413
+      "citations": 415
     },
     {
       "title": "[Nature Communications] A biomimetic neural encoder for spiking neural network",
@@ -41,7 +41,7 @@
       "published": "2023-05-31",
       "link": "https://www.semanticscholar.org/paper/8fa44efea525b8bd930440221c334ff7646efa98",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 156
+      "citations": 157
     },
     {
       "title": "[Computer Vision and Pattern Recognition] Event-based Video Reconstruction via Potential-assisted Spiking Neural Network",
@@ -517,6 +517,13 @@
       "citations": 1
     },
     {
+      "title": "[Connection science] Fuzzy spiking neural network-based neuroadaptive cooperative control for nonlinear UAV systems",
+      "published": "2026-07-29",
+      "link": "https://www.semanticscholar.org/paper/45aa16375f37053cf140c862e07e5c7e0223bba1",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 0
+    },
+    {
       "title": "[2026 International Conference on Computational Intelligence Systems and Devices (ICCISD)] Neuromorphic-GAN-Based Swarm Threat Detection for Autonomous Multi-Agent Drone Systems",
       "published": "2026-07-01",
       "link": "https://www.semanticscholar.org/paper/4cbb08fba241c4ea8bfd4bddadf7ee2f7084b4ad",
@@ -555,13 +562,6 @@
       "title": "[Bulletin of the National Engineering Academy of the Republic of Kazakhstan] Multi-agent systems and hybrid algorithms based on fuzzy logic and neural networks for assessing investment attractiveness of the agro-industrial complex of Kazakhstan",
       "published": "2026-06-30",
       "link": "https://www.semanticscholar.org/paper/2393f76696326fdf9318ff6c352ffa75ca4681cc",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 0
-    },
-    {
-      "title": "[Buildings] Graph Neural Network-Driven Adaptive MARL with Meta-Learning for Resilient Dynamic Optimization of Sports Building Facilities",
-      "published": "2026-09-17",
-      "link": "https://www.semanticscholar.org/paper/66d71d0c8abe8576bc643866cf5b92780fafeedd",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     }
