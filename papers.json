@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 04:48:33",
+  "updated": "2026-12-31 04:53:28",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
@@ -239,7 +239,7 @@
       "published": "2025-10-17",
       "link": "https://www.semanticscholar.org/paper/dedb1867ef5e5c4d46e6012168cc5487cea9d042",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 8
+      "citations": 9
     },
     {
       "title": "[Global Conference on Consumer Electronics] Real-Time ECG Recognition Using Convolutional Spiking Neural Networks with Sparse Encoding for Arrhythmia Detection",
@@ -552,16 +552,16 @@
       "citations": 0
     },
     {
-      "title": "[IEEE Open Journal of the Communications Society] A Multi-Agent Hybrid Transfer Learning and Monte Carlo Tree Search Framework for Energy Efficient UAV Communication in 6G Aerial Networks",
+      "title": "[Social Science Research Network] Adaptive Hierarchical Multi-Agent Reinforcement Learning with Lyapunov-Driven Primal-Dual Control for Fault-Resilient Resource Management in Software-Defined Fog-Edge Infrastructures",
       "published": "2026",
-      "link": "https://www.semanticscholar.org/paper/098e7f10eff5e28b11be9096243bf86516a8a931",
+      "link": "https://www.semanticscholar.org/paper/47438da451d99c8cd8f58b8b6dc38232b7e9f021",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     },
     {
-      "title": "[Bulletin of the National Engineering Academy of the Republic of Kazakhstan] Multi-agent systems and hybrid algorithms based on fuzzy logic and neural networks for assessing investment attractiveness of the agro-industrial complex of Kazakhstan",
-      "published": "2026-06-30",
-      "link": "https://www.semanticscholar.org/paper/2393f76696326fdf9318ff6c352ffa75ca4681cc",
+      "title": "[IEEE Open Journal of the Communications Society] A Multi-Agent Hybrid Transfer Learning and Monte Carlo Tree Search Framework for Energy Efficient UAV Communication in 6G Aerial Networks",
+      "published": "2026",
+      "link": "https://www.semanticscholar.org/paper/098e7f10eff5e28b11be9096243bf86516a8a931",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     }
