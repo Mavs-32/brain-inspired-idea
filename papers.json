@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01 05:12:57",
+  "updated": "2027-01-02 04:43:25",
   "classic_papers": [
     {
       "title": "[International Conference on Learning Representations] Spikformer: When Spiking Neural Network Meets Transformer",
       "published": "2022-09-29",
       "link": "https://www.semanticscholar.org/paper/ffd91f85d6d19e75309ececfd190afa6bb562284",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 712
+      "citations": 714
     },
     {
       "title": "[AAAI Conference on Artificial Intelligence] Spiking-YOLO: Spiking Neural Network for Energy-Efficient Object Detection",
@@ -158,6 +158,62 @@
       "citations": 0
     },
     {
+      "title": "[IEEE Internet of Things Journal] STFD-SNN: A Physics-Constrained Spiking Neural Network Framework for Maritime Radio Environment Map Reconstruction",
+      "published": "2026-08-15",
+      "link": "https://www.semanticscholar.org/paper/d1b5672bce16e3044800d31c82e9f18c0849ab63",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 4
+    },
+    {
+      "title": "[Frontiers in Neuroscience] A hardware-grounded energy taxonomy for comparing deep and Spiking Neural Network inference on edge platforms",
+      "published": "2026-08-11",
+      "link": "https://www.semanticscholar.org/paper/bca447b0692fd4bd37019f0c600bbfdc42e0a4da",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 2
+    },
+    {
+      "title": "[IEEE transactions on consumer electronics] Hardware-Based Spiking Neural Network for Real-Time Hand Gesture Recognition Using MYO Armband EMG Sensor",
+      "published": "2026-08-01",
+      "link": "https://www.semanticscholar.org/paper/0ed33b12017fd8ecfa02362914b2bf9bc77012cf",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 3
+    },
+    {
+      "title": "[Biomimetics] Neuromorphic Cardiac Sensing: A Bio-Inspired Spiking Neural Network with Sensory-Adaptive Encoding for Energy-Efficient Arrhythmia Detection from ECG and PPG Signals",
+      "published": "2026-08-01",
+      "link": "https://www.semanticscholar.org/paper/4d0c19380b7d8733fae43366c03ca68f7d5de451",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 3
+    },
+    {
+      "title": "[IEEE Transactions on Circuits and Systems - II - Express Briefs] Real-Time Gesture Recognition Using Multi-Channel sEMG Signals With Spatial-Temporal Spiking Neural Network",
+      "published": "2026-08-01",
+      "link": "https://www.semanticscholar.org/paper/eadc1041f9aebfaa69396ab5b99c266a9ec0b5fc",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 2
+    },
+    {
+      "title": "[arXiv.org] A Time-Multiplexed Spiking Neural Network Accelerator with Pipelined Readout for FPGA Inference",
+      "published": "2026-08-01",
+      "link": "https://www.semanticscholar.org/paper/baeab9f6b8c0198ecd959ddf1998738c71a326b1",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 2
+    },
+    {
+      "title": "[2026 6th International Conference on Advanced Algorithms and Neural Networks (AANN)] MCM-SNN: A Multi-Compartment Spiking Neural Network for Real-Time Visual Perception",
+      "published": "2026-08-01",
+      "link": "https://www.semanticscholar.org/paper/260eb7b32a791dfdf9c2370a8fa9b38332272013",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 0
+    },
+    {
+      "title": "[Scientific Reports] An energy-aware and lightweight spiking neural network framework for real-time intrusion detection in IoT networks",
+      "published": "2026-07-22",
+      "link": "https://www.semanticscholar.org/paper/bea139c31a98c8516bb67497bda6d6a2e81d7799",
+      "ai_summary": "AI 总结生成失败。",
+      "citations": 2
+    },
+    {
       "title": "[Italian National Conference on Sensors] A Lightweight Keyword Spotting Method Using a Convolutional Spiking Neural Network with Learnable Synaptic Delays",
       "published": "2026-07-01",
       "link": "https://www.semanticscholar.org/paper/2382c1155543b172b812027dae02c98bc581153a",
@@ -172,114 +228,58 @@
       "citations": 0
     },
     {
-      "title": "[2026 IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)] An Energy Efficient Convolutional SNN for EEG Analytics towards Wearable BCI Applications",
-      "published": "2026-03-16",
-      "link": "https://www.semanticscholar.org/paper/007cdff6b095672292961612c6c0ad8ed967e4d4",
+      "title": "[Neural Networks] ReBo-SNN: Boosted spiking neural network with retina mechanism for efficient haze removal.",
+      "published": "2026-07-01",
+      "link": "https://www.semanticscholar.org/paper/deea3c2c50b96ed1e031e59a79d5af052d014b67",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     },
     {
-      "title": "[Electronics] An Energy- and Endurance-Aware Hybrid CMOS–SDC Memristor Convolutional Spiking Neural Network for Edge Intelligence",
-      "published": "2026-03-14",
-      "link": "https://www.semanticscholar.org/paper/5e8db61bb876e8be0f5f26f47e45abb2472c8e52",
+      "title": "[Integr.] ReSCom: A Reconfigurable Spiking Neural Network Accelerator Using Stochastic Computing",
+      "published": "2026-06-11",
+      "link": "https://www.semanticscholar.org/paper/0d1780a5fa93480a19531cb67bce166c77280891",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 3
+      "citations": 2
     },
     {
-      "title": "[International Conference on Computing, Networking and Communications] Energy-Efficient Drowsiness Detection with Spiking Neural Networks",
-      "published": "2026-02-16",
-      "link": "https://www.semanticscholar.org/paper/a43fd30bfae376d11ebcc67d330072d7eade08f4",
+      "title": "[Neuromorphic Computing and Engineering] Spiking neural network inference on FPGAs with hls4ml",
+      "published": "2026-06-08",
+      "link": "https://www.semanticscholar.org/paper/a9703529216201b7bc332553560c55edea21cdf9",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 0
+      "citations": 5
     },
     {
-      "title": "[Bionics of Intelligence] Inference optimization parameters influence spiking neural network efficiency",
-      "published": "2025-12-25",
-      "link": "https://www.semanticscholar.org/paper/b7088e8693c16979ca68c277cbe0b4fa6ab6dfec",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 0
-    },
-    {
-      "title": "[Frontiers in Neuroscience] A hybrid Spiking Neural Network–Transformer architecture for motor imagery and sleep apnea detection",
-      "published": "2025-12-12",
-      "link": "https://www.semanticscholar.org/paper/86bb466e69b1eb08fe50e16862f38b8bca785aed",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 8
-    },
-    {
-      "title": "[Nano letters (Print)] One-Step Annealing-Configured Hf0.2Zr0.8O2 Memristive-Antiferroelectric Devices for Bioinspired CSNN Neuromorphic Computing.",
-      "published": "2025-12-04",
-      "link": "https://www.semanticscholar.org/paper/1253d2377796996933db361709cf84761085eaa9",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 8
-    },
-    {
-      "title": "[Opto-Electronic Advances] Hardware-aware lightweight photonic spiking neural network for pattern classification",
-      "published": "2025-11-29",
-      "link": "https://www.semanticscholar.org/paper/1d6c06ba93e5b0c9255b9884799bc0eff921bd76",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 6
-    },
-    {
-      "title": "[2025 4th International Conference on Artificial Intelligence, Human-Computer Interaction and Robotics (AIHCIR)] In-Sensor Synchronous Spatial-Temporal Encoding for Spiking Neural Networks on Human Action Recognition",
-      "published": "2025-11-28",
-      "link": "https://www.semanticscholar.org/paper/769b4867293ad59c4f5d50c273c39c0719e4c00a",
+      "title": "[IEEE International Joint Conference on Neural Network] Automated Model-to-Transistor Design Framework for Memristor Crossbar-Based Spiking Neural Network Architectures",
+      "published": "2026-06-01",
+      "link": "https://www.semanticscholar.org/paper/fcc09a2eaed7befc564edb3811d70af93ff84968",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     },
     {
-      "title": "[Journal of Artificial Intelligence and Technology] Feature-Optimized Intrusion Detection Based on a Hybrid Spiking Neural Network for the Internet of Things",
-      "published": "2025-11-20",
-      "link": "https://www.semanticscholar.org/paper/cd010352ca94770fe59541a169c76dc4e6b2f891",
+      "title": "[IEEE International Joint Conference on Neural Network] Two-Stage Prediction Intervals via Spiking Neural Network-Gated State-Specific Residual Models for Solar Power Generation",
+      "published": "2026-06-01",
+      "link": "https://www.semanticscholar.org/paper/ad056a73470ae29cd5a4095cc6e872f5534497fc",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 10
+      "citations": 0
     },
     {
-      "title": "[EPJ Quantum Technology] A hybrid spiking neural network - quantum framework for spatio-temporal data classification: a case study on EEG data",
-      "published": "2025-11-11",
-      "link": "https://www.semanticscholar.org/paper/94e422c2cb0245806ac3818639995e2d92e6921c",
+      "title": "[IEEE International Joint Conference on Neural Network] Tiny Spiking Neural Network for On-Edge PPG-based Blood Pressure Estimation",
+      "published": "2026-06-01",
+      "link": "https://www.semanticscholar.org/paper/b53c88da606dad25daaeb9c137d020b9c04bd0a4",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 7
+      "citations": 0
     },
     {
-      "title": "[IEEE Transactions on Mobile Computing] LSNN Model: A Lightweight Spiking Neural Network-Based Depression Classification Model for Wearable EEG Sensors",
-      "published": "2025-11-01",
-      "link": "https://www.semanticscholar.org/paper/0f43a14895b974831a5ba621a148e12b5489ecea",
+      "title": "[IEEE International Joint Conference on Neural Network] Temporal Filters for Spiking Neural Network-based Brain-Computer Interface Classifier",
+      "published": "2026-06-01",
+      "link": "https://www.semanticscholar.org/paper/876f740591c64e9156bf598c9f51e6939bcf1021",
       "ai_summary": "AI 总结生成失败。",
-      "citations": 25
+      "citations": 0
     },
     {
-      "title": "[IEEE Transactions on Parallel and Distributed Systems] Mapping Large-Scale Spiking Neural Network on Arbitrary Meshed Neuromorphic Hardware",
-      "published": "2025-11-01",
-      "link": "https://www.semanticscholar.org/paper/680df4fc926fdfc4b83d93c1bbe182bc0fc8150a",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 7
-    },
-    {
-      "title": "[ACM Multimedia] Advanced SpikingYOLOX: Extending Spiking Neural Network on Object Detection with Spike-based Partial Self-Attention and 2D-Spiking Transformer",
-      "published": "2025-10-27",
-      "link": "https://www.semanticscholar.org/paper/ea13f27ba0b7a2dbf4b0530712c5953385ba0d63",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 6
-    },
-    {
-      "title": "[Nature Communications] A frugal Spiking Neural Network for unsupervised multivariate temporal pattern classification and multichannel spike sorting",
-      "published": "2025-10-17",
-      "link": "https://www.semanticscholar.org/paper/dedb1867ef5e5c4d46e6012168cc5487cea9d042",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 9
-    },
-    {
-      "title": "[Frontiers Artif. Intell.] Hybrid recurrent with spiking neural network model for enhanced anomaly prediction in IoT networks security",
-      "published": "2025-10-09",
-      "link": "https://www.semanticscholar.org/paper/a499e4e3f45f7d62ed00d1b34ecc402870de4924",
-      "ai_summary": "AI 总结生成失败。",
-      "citations": 6
-    },
-    {
-      "title": "[Global Conference on Consumer Electronics] Real-Time ECG Recognition Using Convolutional Spiking Neural Networks with Sparse Encoding for Arrhythmia Detection",
-      "published": "2025-09-23",
-      "link": "https://www.semanticscholar.org/paper/e8b8e8c2c56a1638bd561a7a951241f11701db20",
+      "title": "[IEEE International Joint Conference on Neural Network] Spiking Neural Network-Based Radar Human Activity Recognition",
+      "published": "2026-06-01",
+      "link": "https://www.semanticscholar.org/paper/e7e9151a4881d54d73ee3ac680f6f4d03c1581b9",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     }
@@ -496,16 +496,16 @@
       "citations": 0
     },
     {
-      "title": "[IEEE Open Journal of the Communications Society] A Multi-Agent Hybrid Transfer Learning and Monte Carlo Tree Search Framework for Energy Efficient UAV Communication in 6G Aerial Networks",
+      "title": "[Social Science Research Network] Adaptive Hierarchical Multi-Agent Reinforcement Learning with Lyapunov-Driven Primal-Dual Control for Fault-Resilient Resource Management in Software-Defined Fog-Edge Infrastructures",
       "published": "2026",
-      "link": "https://www.semanticscholar.org/paper/098e7f10eff5e28b11be9096243bf86516a8a931",
+      "link": "https://www.semanticscholar.org/paper/47438da451d99c8cd8f58b8b6dc38232b7e9f021",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     },
     {
-      "title": "[Social Science Research Network] Adaptive Hierarchical Multi-Agent Reinforcement Learning with Lyapunov-Driven Primal-Dual Control for Fault-Resilient Resource Management in Software-Defined Fog-Edge Infrastructures",
+      "title": "[IEEE Open Journal of the Communications Society] A Multi-Agent Hybrid Transfer Learning and Monte Carlo Tree Search Framework for Energy Efficient UAV Communication in 6G Aerial Networks",
       "published": "2026",
-      "link": "https://www.semanticscholar.org/paper/47438da451d99c8cd8f58b8b6dc38232b7e9f021",
+      "link": "https://www.semanticscholar.org/paper/098e7f10eff5e28b11be9096243bf86516a8a931",
       "ai_summary": "AI 总结生成失败。",
       "citations": 0
     },
